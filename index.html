@@ -1,0 +1,313 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Star Beauty - Colección Glam”</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+  <!-- Menú superior -->
+  <div class="top-bar">
+    <div class="top-left">
+      <span>🌟 Envíos gratis en compras mayores a $50</span>
+    </div>
+  </div>
+  <!-- Navegación principal -->
+  <div class="nav">
+    <div class="brand">
+      <div class="logo">
+        <img src="imagenes/logotipo.svg" alt="Logo de la marca">
+      </div>
+      <div>
+        <div style="font-weight:800">Star Beauty</div>
+        <small style="color:var(--muted)">Colección Glam</small>
+      </div>
+    </div>
+
+    <nav>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul id="menuList">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#empresa">Empresa</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a class="cta" href="#contacto">Encargar</a></li>
+      </ul>
+    </nav>
+
+    <!-- Buscador -->
+    <div class="search-bar">
+      <input type="text" placeholder="🔍 Buscar productos..." id="searchInput">
+      <button class="search-btn">Buscar</button>
+    </div>
+  </div>
+</header>
+
+    <section id="inicio" class="hero">
+      <div class="fade-in">
+        <h1>Explora, elige y deslumbra</h1>
+        <p>Descubre una experiencia de belleza única, donde cada tono, textura y acabado ha sido pensado para ti.
+          Porque mereces sentirte hermosa, poderosa y auténtica en cada paso.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#productos">Ver colección</a>
+          <a class="btn btn-outline" href="#empresa">Nuestra historia</a>
+        </div>
+      </div>
+    </section>
+   <aside class="carousel fade-in">
+    <div id="slides" class="slides">
+      <div class="slide"><img src="imagenes/carrusel10.jpg" alt=/></div>
+      <div class="slide"><img src="imagenes/carrusel11.jpg" alt=/></div>
+      <div class="slide"><img src= "imagenes/carrusel9.jpg" alt=/></div>
+      <div class="slide"><img src="imagenes/carrusel12.jpg" alt=/></div>
+      <div class="slide"><img src="imagenes/carrusel2.jpg" alt=/></div>
+      <div class="slide"><img src="imagenes/carrusel14.jpg" alt=/></div>  
+    </div>
+
+    <!-- Puntos de navegación -->
+    <div id="dots" class="dots"></div>
+  </div>
+</aside>
+
+   <section id="productos">
+  <h2>Nuestros productos de maquillaje</h2>
+  <div class="grid-3">
+
+    <!-- Producto 1 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Base Líquida Glow', 'Proporciona un acabado radiante y natural, ideal para todo tipo de piel.')">
+        <img src="imagenes/imagen11.jpeg" alt="Base líquida" />
+      </div>
+      <div class="product-title">Base Líquida Glow</div>
+      <div class="product-price">$25</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 2 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Paleta de Sombras Rosé', 'Colores cálidos y brillantes perfectos para cualquier ocasión.')">
+        <img src="imagenes/imagen12.jpeg" alt="Paleta de sombras" />
+      </div>
+      <div class="product-title">Paleta de Sombras Rosé</div>
+      <div class="product-price">$40</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 3 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Labial Mate Rubí', 'Color intenso con acabado mate que dura todo el día.')">
+        <img src="imagenes/imagen13.jpeg" alt="Labial mate" />
+      </div>
+      <div class="product-title">Labial Mate Rubí</div>
+      <div class="product-price">$18</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 4 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Rubor Compacto Coral', 'Aporta un toque de color saludable con textura suave.')">
+        <img src="imagenes/imagen14.jpeg" alt="Rubor compacto" />
+      </div>
+      <div class="product-title">Rubor Compacto Coral</div>
+      <div class="product-price">$22</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 5 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Rímel Volumen Intenso', 'Realza tus pestañas con volumen y definición extrema.')">
+        <img src="imagenes/imagen15.jpeg" alt="Rímel" />
+      </div>
+      <div class="product-title">Rímel Volumen Intenso</div>
+      <div class="product-price">$20</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 6 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Iluminador Dorado', 'Resalta tu rostro con un brillo dorado irresistible.')">
+        <img src="imagenes/imagen16.jpeg" alt="Iluminador" />
+      </div>
+      <div class="product-title">Iluminador Dorado</div>
+      <div class="product-price">$28</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 7 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Delineador Líquido Precisión', 'Trazos finos y definidos para una mirada impactante.')">
+        <img src="imagenes/delineador7.jpg" alt="Delineador líquido" />
+      </div>
+      <div class="product-title">Delineador Líquido Precisión</div>
+      <div class="product-price">$15</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 8 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Corrector Alta Cobertura', 'Oculta imperfecciones y ojeras con un acabado natural.')">
+        <img src="imagenes/corrector6.jpg" alt="Corrector" />
+      </div>
+      <div class="product-title">Corrector Alta Cobertura</div>
+      <div class="product-price">$19</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 9 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Pestañas Postizas Drama Look', 'Dale volumen y dramatismo a tu mirada.')">
+        <img src="imagenes/pestañas4.jpg" alt="Pestañas postizas" />
+      </div>
+      <div class="product-title">Pestañas Postizas Drama Look</div>
+      <div class="product-price">$12</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 10 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Set de Brochas Premium', 'Brochas suaves y duraderas para un maquillaje profesional.')">
+        <img src="imagenes/brochas3.jpg" alt="Brochas de maquillaje" />
+      </div>
+      <div class="product-title">Set de Brochas Premium</div>
+      <div class="product-price">$35</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 11 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Polvo Compacto Natural Touch', 'Acabado suave y sin brillo para una piel perfecta.')">
+        <img src="imagenes/polvo2.jpg" alt="Polvo compacto" />
+      </div>
+      <div class="product-title">Polvo Compacto Natural Touch</div>
+      <div class="product-price">$23</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+    <!-- Producto 12 -->
+    <article class="card hover-rise">
+      <div class="product-img" onclick="mostrarDescripcion('Spray Fijador de Maquillaje', 'Mantén tu maquillaje intacto durante horas.')">
+        <img src="imagenes/spray1.jpg" alt="Spray fijador" />
+      </div>
+      <div class="product-title">Spray Fijador de Maquillaje</div>
+      <div class="product-price">$27</div>
+      <button class="btn" onclick="agregarAlCarrito()">Comprar</button>
+    </article>
+
+  </div>
+</section>
+
+<!-- Icono flotante del carrito -->
+<div class="chat-icon" id="cart-btn" onclick="mostrarFelicitacion()">🛒<span id="cart-count">0</span></div>
+
+<!-- Modal de descripción -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="cerrarModal()">&times;</span>
+    <h3 id="modal-title"></h3>
+    <p id="modal-description"></p>
+  </div>
+</div>
+</section>
+    <section id="empresa" class="company">
+  <div class="card fade-in">
+    <h3>Visión</h3>
+    <p>Ser una marca líder en maquillaje, reconocida por su calidad, innovación e inclusión.</p>
+
+    <h3>Misión</h3>
+    <p>Ofrecer maquillaje de calidad que realce la belleza natural y permita expresar confianza y estilo propio.</p>
+
+    <h3>Valores</h3>
+    <ul>
+      <li>Calidad</li>
+      <li>Confianza</li>
+      <li>Transparencia</li>
+    </ul>
+  </div>
+
+  <!-- Historia de la empresa -->
+  <div class="history fade-in">
+    <h3>Nuestra Historia</h3>
+    <p>
+      Star Beauty nació en 2015 con el sueño de crear una marca que combinara elegancia, autenticidad 
+      y pasión por el maquillaje. Iniciamos como un pequeño emprendimiento artesanal, fabricando 
+      labiales y bases naturales con ingredientes cuidadosamente seleccionados.  
+      <br><br>
+      Con el paso del tiempo, evolucionamos hacia una marca reconocida a nivel nacional, impulsada 
+      por la innovación, la sostenibilidad y el amor por resaltar la belleza única de cada persona.  
+      Hoy, continuamos creciendo, ofreciendo productos de alta calidad que inspiran confianza y estilo 
+      en cada aplicación.
+    </p>
+
+    <div class="history-img">
+      <img src="imagenes/local.jpg" alt="Historia de Star Beauty">
+    </div>
+  </div>
+</section>
+    <section id="contacto" class="contact-section">
+  <div class="contact-container">
+    <h3>📩 Contáctanos</h3>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Nombre" required />
+      <input type="email" id="email" placeholder="Correo" required />
+      <textarea id="message" rows="5" placeholder="Tu mensaje" required></textarea>
+      <button type="submit">Enviar mensaje 💌</button>
+    </form>
+  </div>
+<br><br>
+  <!-- Mapa -->
+  <div class="map-container">
+    <h3>📍 Encuéntranos aquí</h3>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.449701059769!2d-89.2181912248158!3d13.692940686710186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f633095d8397e05%3A0x5b512d74a7a253c0!2sSan%20Salvador%2C%20El%20Salvador!5e0!3m2!1ses!2ssv!4v1697045200000!5m2!1ses!2ssv" 
+      width="100%" 
+      height="350" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+    <footer class="site-footer">
+  <div class="footer-container">
+    <!-- Sección de contacto -->
+    <div class="footer-section">
+      <h3>Contáctanos</h3>
+      <p>📍 Dirección: Calle Dulce #45, Ciudad Repostera</p>
+      <p>📞 Tel: +503 7890-1234</p>
+      <p>✉️ Email: contacto@Star Beauty .com</p>
+    </div>
+
+    <!-- Redes sociales -->
+    <div class="footer-section">
+      <h3>Síguenos</h3>
+      <div class="social-icons">
+        <a href="https://wa.me/50378901234" target="_blank" aria-label="WhatsApp">
+          <img src="imagenes/whatsapp.jpg" alt="WhatsApp">
+        </a>
+        <a href="https://www.tiktok.com/@sweetbites" target="_blank" aria-label="TikTok">
+          <img src="imagenes/tik tok.jpg" alt="TikTok">
+        </a>
+        <a href="https://facebook.com/sweetbites" target="_blank" aria-label="Facebook">
+          <img src="imagenes/facebook.jpg" alt="Facebook">
+        </a>
+        <a href="https://instagram.com/sweetbites" target="_blank" aria-label="Instagram">
+          <img src="imagenes/instagram.jpg" alt="Instagram">
+        </a>
+        
+      </div>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Star Beauty  — Todos los derechos reservados </p>
+  </div>
+</footer>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
